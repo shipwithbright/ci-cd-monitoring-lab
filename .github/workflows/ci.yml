@@ -23,7 +23,9 @@ jobs:
       # Step 3: Run the application
       - name: Run application
         run: python app.py
-
+      # Step 4: Enhancement
+      - name: Print Python Version
+        run: python --version
       # Step 4: Optional: Echo success message
       - name: Build Success
         run: echo "CI Pipeline executed successfully!"
